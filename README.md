@@ -1,0 +1,2 @@
+# Bruno-
+Cyxyxpdysooyzxupxpyxlxluxylalualylyzluxluzlyzlyzktzgkzgksgksgkzkgsgzkgxgixyooxigxyodmgmgdkdgkdykdydklhspysoysoysoyspyxpyxluxupxpuxpusypxupd dois a syosoysypxpu que sim as de ydyoxpyxoydoyxyoxyoxtozypzlysylaylsypapuspyzlyxkgsoyzkgxoyskgzoysyo693963)6$258$85$85#95#85√×85(&amp;#9$$59$-/ 3732743243272372372342cfnkggjfjfjfufjfjfhfhjffjtjfjjfgjfjjffufufjfjfj
